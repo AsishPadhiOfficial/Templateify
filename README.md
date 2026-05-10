@@ -1,16 +1,43 @@
-# React + Vite
+# Templateify - AI-Powered Website Builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Templateify is a powerful, visual website builder that allows you to create, edit, and export modern websites using AI commands and a drag-and-drop interface.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Visual Editor**: Drag-and-drop sections, edit text and images in real-time, and customize styles effortlessly.
+- **AI-Powered Commands**: Use natural language to transform your website. Just say "Make the header dark blue" or "Generate a fintech landing page copy," and Templateify handles it.
+- **Zero-Config AI Assistant**:
+  - **Auto-Detection**: Supports both **OpenAI** and **Google Gemini** API keys.
+  - **Native Gemini Support**: Optimized for Google Gemini to ensure high reliability and zero CORS issues.
+  - **Provider Badges**: Real-time feedback on which AI provider is being used.
+- **Bi-directional Sync**: Changes in the editor reflect instantly in the live canvas.
+- **Full Export**: Export your website as a clean, ready-to-deploy HTML/CSS package.
 
-## React Compiler
+## 🛠️ Getting Started
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Prerequisites
+- Node.js installed on your machine.
 
-## Expanding the ESLint configuration
+### Installation
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/AsishPadhiOfficial/Templateify.git
+   ```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and `[typescript-eslint](https://typescript-eslint.io)` in your project.
+## 🤖 Using the AI Assistant
+1. Open the **AI** tab in the right panel.
+2. Paste your **OpenAI API Key** (starts with `sk-`) or **Google Gemini API Key** (starts with `AIzaSy`).
+3. You will see a badge confirming your provider (e.g., "GOOGLE GEMINI DETECTED").
+4. Enter your command in the textarea and click **Generate Draft**.
+5. Review the changes and click **Apply Draft** to finalize them.
+
+## 📝 License
+This project is licensed under the MIT License.
