@@ -184,7 +184,7 @@ export default function CenterCanvas({ editorState, setEditorState, device, isPr
           srcDoc={srcdoc}
           style={{ width: '100%', height: '100%', border: 'none' }}
           title="Template Preview"
-          sandbox="allow-scripts allow-same-origin"
+          sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals"
         />
       </div>
     </div>
